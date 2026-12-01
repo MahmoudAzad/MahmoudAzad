@@ -4,7 +4,7 @@
 
 <img align="right" width="25%" alt="Coding GIF" src="https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif"/>
 
-I'm a Frontend Developer with 5+ years of experience building web applications with React, Next.js, and TypeScript. I also have hands-on experience in backend development with NestJS, PostgreSQL, and TypeORM, building REST APIs and working with database design and business logic.
+I'm a Full-Stack Develope with 5+ years of experience building web applications with React, Next.js, and TypeScript. I also have hands-on experience in backend development with NestJS, PostgreSQL, and TypeORM, building REST APIs and working with database design and business logic.
 
 - 💻 Focused on clean code, performance, and maintainable architecture.
 - 🌱 Currently deepening my knowledge of backend development and software architecture.
